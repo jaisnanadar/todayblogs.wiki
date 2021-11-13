@@ -1,4 +1,4 @@
-Great things about **[hire bodyguards in London](https://ukcloseprotectionservices.co.uk)**
+Great things about [hire bodyguards in London](https://ukcloseprotectionservices.co.uk)
 
 Bodyguards are a fantastic way to safeguard all your family members, and there are many benefits associated with employing one. They provides you with satisfaction as well as supply the extra protection you might need while on holiday or at the job. They could be called on for personal reasons by individuals in high positions of power, frequently those who maintain a higher position of honor, such as an athlete, a CEO, or a politician. It really is their duty to safeguard their employer’s family and their investments.
 
